@@ -16,6 +16,20 @@ Based in Germany · EU timezone
 - **ML and data services** with Python APIs, predictive models, anomaly detection and reporting pipelines
 - **Production deployments** with Docker, cloud infrastructure, CI/CD, monitoring and cost guardrails
 
+## Featured projects
+
+<a href="https://github.com/usman9114/inbox-to-crm-agent"><img src="assets/inbox-to-crm-agent.webp" alt="inbox-to-crm-agent banner" width="100%"></a>
+
+n8n + FastAPI + LLM workflow that classifies inbound email, extracts lead fields to a strict schema and writes them to a CRM sheet with Slack alerts. 100% intent accuracy and 95.8% field match on 51 synthetic emails with the free GLM-4.5-Flash model.
+
+<a href="https://github.com/usman9114/doc-extract"><img src="assets/doc-extract.webp" alt="doc-extract banner" width="100%"></a>
+
+OCR + LLM pipeline that turns receipts and invoices into validated JSON, checks that totals add up and flags documents for review. 90% of totals correct on 50 held-out CORD receipts (vision mode, US$0.24 per 100).
+
+<a href="https://github.com/usman9114/tiny-tumor-detector"><img src="assets/tiny-tumor-detector.webp" alt="tiny-tumor-detector banner" width="100%"></a>
+
+YOLOv8s brain-tumour detector compressed to a YOLOv8n INT8 ONNX model: 12.5x smaller and 4.5x faster on CPU, mAP@50 down 1.4 points. Demo on public data, not for clinical use.
+
 ## Public demos in progress
 
 I am publishing small, runnable demos that show the full system, not only the model call.
